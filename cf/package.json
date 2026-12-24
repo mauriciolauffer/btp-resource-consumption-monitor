@@ -20,7 +20,7 @@
     "@sap-cloud-sdk/openapi-generator": "^3.18.1",
     "@sap/cds-dk": "^7.9.7",
     "@sap/eslint-plugin-cds": "^3.0.4",
-    "@sap/ux-specification": "^1.120.17",
+    "@sap/ux-specification": "^1.144.13",
     "@types/node": "^20.14.9",
     "eslint": "^9.5.0",
     "rimraf": "^5.0.7"
